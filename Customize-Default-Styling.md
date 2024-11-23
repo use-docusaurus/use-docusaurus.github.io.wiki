@@ -15,3 +15,9 @@ Ref: [PR](https://github.com/use-docusaurus/use-docusaurus.github.io/pull/3)
 - Later follow the PR and make those changes.
 - You can see a sample page here: https://use-docusaurus.github.io/tailwind (To make sure tailwind is working). You can use this in local only to test
 - We install a plugin to scope preflight classes implementation as we already have docusaurus styling. When we want to use tailwind, we just need to apply `twp` class
+
+
+### Add custom classes
+
+- Add custom classes and add container
+- Change colors to primary color even in SVGs
