@@ -19,5 +19,7 @@ Ref: [PR](https://github.com/use-docusaurus/use-docusaurus.github.io/pull/3)
 
 ### Add custom classes
 
+Ref: [PR](https://github.com/use-docusaurus/use-docusaurus.github.io/pull/4)
+
 - Add custom classes and add container
 - Change colors to primary color even in SVGs
